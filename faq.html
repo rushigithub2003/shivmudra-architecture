@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | Shivmudra Architecture</title>
+    <meta name="description" content="Frequently Asked Questions about Shivmudra Architecture's services, process, and design philosophy.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        .faq-wrapper {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 1rem;
+            border-bottom: 1px solid var(--color-border);
+        }
+        
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            background: none;
+            border: none;
+            padding: 20px 0;
+            font-size: 1.3rem;
+            font-family: var(--font-secondary);
+            cursor: pointer;
+            position: relative;
+            color: var(--color-text);
+            transition: var(--transition);
+        }
+        
+        .faq-question:hover {
+            color: var(--color-text-light);
+        }
+        
+        .faq-question::after {
+            content: '+';
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            font-weight: 300;
+            transition: transform 0.3s ease;
+        }
+        
+        .faq-question.active::after {
+            content: '−';
+            transform: translateY(-50%) rotate(180deg);
+        }
+        
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        
+        .faq-answer p {
+            padding-bottom: 20px;
+            color: var(--color-text-light);
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span>Shivmudra</span> Architecture
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="faq.html" class="nav-link active">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container fade-up">
+            <h1 class="page-title">FAQ</h1>
+            <p class="page-subtitle">Frequently Asked Questions</p>
+        </div>
+    </header>
+    <!-- FAQ Section -->
+    <section class="section-padding">
+        <div class="container fade-up">
+            <div class="faq-wrapper">
+                
+                <div class="faq-item">
+                    <button class="faq-question">What services does Shivmudra Architecture provide?</button>
+                    <div class="faq-answer">
+                        <p>We provide comprehensive design solutions, including Structural Architecture Design, Interior Design, Space Planning, Landscape Planning, and full Consultation and Design Development processes from initial sketching to final execution.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How does the design process work?</button>
+                    <div class="faq-answer">
+                        <p>Our process generally moves through four phases: Discovery & Concept, where we understand your requirements; Design Development, refining the concept into concrete structural and interior plans; Technical Precision, creating blueprints for contractors; and Execution & Delivery, where we oversee quality and implementation on site.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What types of projects do you handle?</button>
+                    <div class="faq-answer">
+                        <p>We work on a diverse array of typologies ranging from bespoke luxury residential homes to dynamic commercial office spaces, institutional buildings, and comprehensive landscape redesigns.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How can clients start a project?</button>
+                    <div class="faq-answer">
+                        <p>Starting is simple. Reach out to us via our contact page to schedule an initial consultation. We'll discuss your site, budget, functional requirements, and overarching vision to determine the best path forward.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Do you undertake projects outside of Nandura, Maharashtra?</button>
+                    <div class="faq-answer">
+                        <p>Yes. While our studio is based in Nandura, we take upon select architecture and interior design projects across Maharashtra and neighboring regions, ensuring our distinctive ethos is maintained regardless of location.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container fade-up">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Shivmudra</h2>
+                    <p>Designing Timeless Spaces with Vision and Precision.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Office</h3>
+                    <p>Nandura, Maharashtra<br>India 443404</p>
+                    <p class="mt-2"><a href="mailto:info@shivmudraarchitecture.com">info@shivmudraarchitecture.com</a></p>
+                    <p>+91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shivmudra Architecture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

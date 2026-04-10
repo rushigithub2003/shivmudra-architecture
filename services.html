@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Shivmudra Architecture</title>
+    <meta name="description" content="Explore Shivmudra Architecture's comprehensive services: Architectural Design, Interior Design, Landscape, and 3D Visualization in Nandura.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        .service-detail {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 6rem;
+        }
+        
+        .service-detail:nth-child(even) .service-content {
+            order: 2;
+        }
+        
+        .service-detail:nth-child(even) .service-image {
+            order: 1;
+        }
+        
+        .service-image {
+            position: relative;
+        }
+        
+        .service-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+        
+        .service-feature-list {
+            margin-top: 1.5rem;
+        }
+        
+        .service-feature-list li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 0.8rem;
+            color: var(--color-text-light);
+        }
+        
+        .service-feature-list li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--color-accent);
+            font-size: 1.2rem;
+        }
+        
+        @media screen and (max-width: 900px) {
+            .service-detail {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            .service-detail:nth-child(even) .service-content {
+                order: 1;
+            }
+            .service-detail:nth-child(even) .service-image {
+                order: 2;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span>Shivmudra</span> Architecture
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link active">Services</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container fade-up">
+            <h1 class="page-title">Our Services</h1>
+            <p class="page-subtitle">Comprehensive Design Solutions</p>
+        </div>
+    </header>
+
+    <!-- Detailed Services Content -->
+    <section class="section-padding pb-0">
+        <div class="container">
+            
+            <!-- Service 1 -->
+            <div class="service-detail fade-up">
+                <div class="service-content">
+                    <h2 class="section-title">Architectural Design</h2>
+                    <p>We provide full-spectrum architectural design services for residential, commercial, and institutional projects. From the initial concept sketches to detailed execution drawings, our focus is on structural integrity and spatial innovation.</p>
+                    <ul class="service-feature-list">
+                        <li>Site Analysis & Feasibility Studies</li>
+                        <li>Concept Development</li>
+                        <li>Structural Planning</li>
+                        <li>Sustainable Architecture Design</li>
+                        <li>Council Approvals & Documentation</li>
+                    </ul>
+                </div>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1541888081604-5f5641ceac97?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Architectural Design">
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-detail fade-up">
+                <div class="service-content">
+                    <h2 class="section-title">Interior Design</h2>
+                    <p>Creating functional, elegant, and personalized interiors that reflect the client’s identity. We meticulously select materials, finishes, lighting, and furniture to bring life to interior spaces, enhancing everyday experiences.</p>
+                    <ul class="service-feature-list">
+                        <li>Space Planning & Layout Optimization</li>
+                        <li>Custom Furniture Design</li>
+                        <li>Material & Finish Selection</li>
+                        <li>Lighting Design</li>
+                        <li>Color Consultation</li>
+                    </ul>
+                </div>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Interior Design">
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-detail fade-up">
+                <div class="service-content">
+                    <h2 class="section-title">Space Planning</h2>
+                    <p>Optimizing how a space is utilized. We analyze the functional requirements of an environment and organize the space to maximize efficiency, circulation, and natural light, particularly for commercial or constrained residential sites.</p>
+                    <ul class="service-feature-list">
+                        <li>Workflow Analysis</li>
+                        <li>Circulation Optimization</li>
+                        <li>Zoning and Partitioning</li>
+                        <li>Occupancy Strategies</li>
+                    </ul>
+                </div>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Space Planning">
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-detail fade-up">
+                <div class="service-content">
+                    <h2 class="section-title">Landscape Planning</h2>
+                    <p>Seamlessly integrating the built environment with the natural world. Our landscape planning enhances the aesthetic and ecological value of a property through thoughtful hardscape and softscape design.</p>
+                    <ul class="service-feature-list">
+                        <li>Site Grading & Topography</li>
+                        <li>Planting Design & Horticulture</li>
+                        <li>Outdoor Living Spaces</li>
+                        <li>Water Features & Irrigation Planning</li>
+                    </ul>
+                </div>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1558904541-efa843a96f09?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Landscape Planning">
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-detail fade-up">
+                <div class="service-content">
+                    <h2 class="section-title">Consultation & Design Development</h2>
+                    <p>Expert advisory for individuals and organizations planning a new build or renovation. We help clarify the vision, define the scope, budget estimation, and guide clients through the complex design and construction process.</p>
+                    <ul class="service-feature-list">
+                        <li>Pre-Design Consultation</li>
+                        <li>Budget Estimates & Cost Analysis</li>
+                        <li>Project Management Advisory</li>
+                        <li>Material Sourcing & Procurement Support</li>
+                    </ul>
+                </div>
+                <div class="service-image">
+                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Consultation">
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="section-padding bg-light text-center">
+        <div class="container fade-up">
+            <h2 class="section-title">Ready to start your project?</h2>
+            <p class="intro-text" style="font-size: 1.1rem; margin-bottom: 2rem;">Let us bring your vision to life through innovative design solutions.</p>
+            <a href="contact.html" class="btn btn-primary">Contact Us Today</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container fade-up">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Shivmudra</h2>
+                    <p>Designing Timeless Spaces with Vision and Precision.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Office</h3>
+                    <p>Nandura, Maharashtra<br>India 443404</p>
+                    <p class="mt-2"><a href="mailto:info@shivmudraarchitecture.com">info@shivmudraarchitecture.com</a></p>
+                    <p>+91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shivmudra Architecture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Shivmudra Architecture</title>
+    <meta name="description" content="Portfolio of Shivmudra Architecture featuring residential, commercial, and interior design projects in Maharashtra.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    
+    <style>
+        .filter-container {
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .filter-btn {
+            background: none;
+            border: none;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 8px 16px;
+            margin: 0 5px;
+            cursor: pointer;
+            color: var(--color-text-light);
+            transition: var(--transition);
+            border-bottom: 1px solid transparent;
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            color: var(--color-accent);
+            border-bottom: 1px solid var(--color-accent);
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        
+        .gallery-item {
+            display: block;
+            transition: opacity 0.4s ease, transform 0.4s ease;
+        }
+        
+        .gallery-img {
+            overflow: hidden;
+            position: relative;
+            aspect-ratio: 4/5;
+            margin-bottom: 1rem;
+        }
+        
+        .gallery-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+        
+        .gallery-item:hover .gallery-img img {
+            transform: scale(1.05);
+        }
+        
+        .g-category {
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--color-text-light);
+        }
+        
+        .g-title {
+            font-size: 1.4rem;
+            font-family: var(--font-secondary);
+            margin-top: 0.2rem;
+        }
+        
+        @media screen and (max-width: 900px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media screen and (max-width: 600px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            .filter-btn {
+                display: block;
+                margin: 10px auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span>Shivmudra</span> Architecture
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container fade-up">
+            <h1 class="page-title">Selected Projects</h1>
+            <p class="page-subtitle">A Showcase of Form & Function</p>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="section-padding">
+        <div class="container fade-up">
+            
+            <!-- Filters -->
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="interiors">Interiors</button>
+            </div>
+            
+            <!-- Grid -->
+            <div class="gallery-grid pt-4">
+                
+                <a href="#" class="gallery-item" data-category="residential">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="The Glass Pavilion">
+                    </div>
+                    <div class="g-category">Residential</div>
+                    <h3 class="g-title">The Glass Pavilion</h3>
+                </a>
+                
+                <a href="#" class="gallery-item" data-category="commercial">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Nexus Corporate HQ">
+                    </div>
+                    <div class="g-category">Commercial</div>
+                    <h3 class="g-title">Nexus Corporate HQ</h3>
+                </a>
+                
+                <a href="#" class="gallery-item" data-category="interiors">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Minimalist Loft">
+                    </div>
+                    <div class="g-category">Interiors</div>
+                    <h3 class="g-title">Minimalist Loft</h3>
+                </a>
+                
+                <a href="#" class="gallery-item" data-category="residential">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Courtyard Villa">
+                    </div>
+                    <div class="g-category">Residential</div>
+                    <h3 class="g-title">Courtyard Villa</h3>
+                </a>
+
+                <a href="#" class="gallery-item" data-category="commercial">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1572025442646-cdec8a9de915?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="The Atrium">
+                    </div>
+                    <div class="g-category">Commercial</div>
+                    <h3 class="g-title">The Atrium Plaza</h3>
+                </a>
+
+                <a href="#" class="gallery-item" data-category="interiors">
+                    <div class="gallery-img">
+                        <img src="https://images.unsplash.com/photo-1600607686527-6fb886090705?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Urban Studio">
+                    </div>
+                    <div class="g-category">Interiors</div>
+                    <h3 class="g-title">Urban Studio</h3>
+                </a>
+
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container fade-up">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Shivmudra</h2>
+                    <p>Designing Timeless Spaces with Vision and Precision.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Office</h3>
+                    <p>Nandura, Maharashtra<br>India 443404</p>
+                    <p class="mt-2"><a href="mailto:info@shivmudraarchitecture.com">info@shivmudraarchitecture.com</a></p>
+                    <p>+91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shivmudra Architecture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>

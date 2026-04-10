@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Shivmudra Architecture</title>
+    <meta name="description" content="Learn about Shivmudra Architecture's philosophy, vision, and team. Designing timeless spaces in Nandura, Maharashtra.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-image img {
+            width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        .mission-vision {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .mv-card {
+            background: white;
+            padding: 2.5rem;
+            border-left: 3px solid var(--color-accent);
+        }
+        .mv-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            font-family: var(--font-secondary);
+        }
+        
+        .founder-section {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        
+        .approach-timeline {
+            border-left: 2px solid var(--color-border);
+            padding-left: 30px;
+            margin-left: 20px;
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 3rem;
+        }
+        
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -37px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            background-color: var(--color-accent);
+            border-radius: 50%;
+        }
+        
+        .timeline-item h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        @media screen and (max-width: 900px) {
+            .about-grid, .mission-vision, .founder-section {
+                grid-template-columns: 1fr;
+            }
+            .founder-section {
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span>Shivmudra</span> Architecture
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container fade-up">
+            <h1 class="page-title">About Our Studio</h1>
+            <p class="page-subtitle">Designing Timeless Spaces with Vision and Precision</p>
+        </div>
+    </header>
+
+    <!-- Studio Overview & Philosophy -->
+    <section class="section-padding">
+        <div class="container fade-up">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title">Design Philosophy</h2>
+                    <p class="intro-text" style="font-size: 1.1rem; color: var(--color-text); margin: 0 0 1.5rem 0;">
+                        At Shivmudra Architecture, we believe that architecture is more than just constructing buildings; it is the art of creating environments that inspire, comfort, and elevate human life.
+                    </p>
+                    <p style="margin-bottom: 1.5rem;">
+                        Located in the heart of Nandura, Maharashtra, our studio brings together a collective of passionate designers and architects. Our approach is deeply rooted in understanding the context, culture, and specific needs of each client. We strive to blend modern aesthetic sensibilities with timeless, practical design principles.
+                    </p>
+                    <p>
+                        Every project we undertake is a unique journey where we balance form and function with sustainability and innovation, ensuring a lasting and positive impact.
+                    </p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Architecture Studio">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision and Mission -->
+    <section class="section-padding bg-light">
+        <div class="container fade-up">
+            <h2 class="section-title text-center">Vision & Mission</h2>
+            <div class="mission-vision">
+                <div class="mv-card">
+                    <h3>Our Vision</h3>
+                    <p>To be recognized as a leading architectural firm that shapes the future of the built environment through innovative, sustainable, and emotionally resonant design solutions that stand the test of time.</p>
+                </div>
+                <div class="mv-card">
+                    <h3>Our Mission</h3>
+                    <p>To deliver exceptional architectural and interior design services by fostering collaborative client relationships, paying meticulous attention to detail, and maintaining a steadfast commitment to quality and integrity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="section-padding">
+        <div class="container fade-up">
+            <h2 class="section-title mb-4">Leadership</h2>
+            <div class="founder-section mt-4">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556157382-97eda2d62296?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Principal Architect">
+                </div>
+                <div class="about-content">
+                    <h3 style="font-family: var(--font-secondary); font-size: 2rem; margin-bottom: 0.5rem;">Principal Architect</h3>
+                    <p style="color: var(--color-text-light); text-transform: uppercase; letter-spacing: 1px; font-size: 0.9rem; margin-bottom: 2rem;">Founder, Shivmudra Architecture</p>
+                    <p style="margin-bottom: 1.5rem;">
+                        With a profound passion for minimalist design and structural integrity, the principal architect established Shivmudra Architecture to bridge the gap between contemporary aesthetics and local context in Maharashtra. 
+                    </p>
+                    <p>
+                        Drawing inspiration from both modern architectural movements and indigenous design principles, the vision is to create spaces that are not only visually striking but inherently comfortable and functional for the people who inhabit them. Their leadership emphasizes a hands-on approach, overseeing each project from conception through to final execution.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Approach -->
+    <section class="section-padding bg-light">
+        <div class="container fade-up">
+            <div class="section-header">
+                <h2 class="section-title">Our Design Approach</h2>
+            </div>
+            <div class="approach-timeline pt-4">
+                <div class="timeline-item">
+                    <h3>1. Discovery & Concept</h3>
+                    <p>We begin by listening closely to our clients to understand their vision, lifestyle, and site context. This deep exploration allows us to develop a strong conceptual framework tailored to specific needs.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>2. Design Development</h3>
+                    <p>Through iterative sketching, 3D modeling, and spatial planning, we refine the concept. We meticulously curate materials, light, and form to ensure perfect harmony in the design.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>3. Technical Precision</h3>
+                    <p>Our team develops comprehensive technical drawings and specifications, ensuring every architectural detail is thoroughly planned for flawless construction.</p>
+                </div>
+                <div class="timeline-item">
+                    <h3>4. Execution & Delivery</h3>
+                    <p>Working closely with trusted contractors and artisans, we oversee the construction phase, upholding strict quality standards until the final space is successfully delivered.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container fade-up">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>Shivmudra</h2>
+                    <p>Designing Timeless Spaces with Vision and Precision.</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="faq.html">FAQ</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">LinkedIn</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h3>Office</h3>
+                    <p>Nandura, Maharashtra<br>India 443404</p>
+                    <p class="mt-2"><a href="mailto:info@shivmudraarchitecture.com">info@shivmudraarchitecture.com</a></p>
+                    <p>+91 98765 43210</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shivmudra Architecture. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+</html>
